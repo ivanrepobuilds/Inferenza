@@ -1,0 +1,4 @@
+# LLD è incluso nella toolchain GNU di rustup e gestisce anche le librerie
+# di importazione di Windows generate dal suo front-end in modalità link.
+[target.x86_64-pc-windows-gnu]
+linker = "rust-lld"

@@ -1,0 +1,23 @@
+{
+  "guadagno_confermato": true,
+  "modello": "example/legacy-model:q4",
+  "opzioni": {
+    "num_batch": 512,
+    "num_ctx": 4096,
+    "num_thread": 6
+  },
+  "qualita_ottimizzata": [
+    7,
+    8
+  ],
+  "qualita_riferimento": [
+    7,
+    8
+  ],
+  "secondi_ottimizzata": 9.5,
+  "secondi_riferimento": 10.0,
+  "server": {
+    "OLLAMA_FLASH_ATTENTION": "1",
+    "OLLAMA_KV_CACHE_TYPE": "f16"
+  }
+}
